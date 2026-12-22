@@ -1,1 +1,128 @@
-const projects = [{"title": "Exam Reminder", "category": "Inspirational", "image": "assets/project-01.webp"}, {"title": "Arewa Crunchy Chin-Chin", "category": "Commercial", "image": "assets/project-02.webp"}, {"title": "Esther Birthday", "category": "Celebrations", "image": "assets/project-03.webp"}, {"title": "Yusuff Birthday", "category": "Celebrations", "image": "assets/project-04.webp"}, {"title": "Friends Quotes", "category": "Inspirational", "image": "assets/project-05.webp"}, {"title": "Dare Birthday", "category": "Celebrations", "image": "assets/project-06.webp"}, {"title": "Ewaoluwa Birthday", "category": "Celebrations", "image": "assets/project-07.webp"}, {"title": "Global Mission", "category": "Ministry", "image": "assets/project-08.webp"}, {"title": "God\u2019s Girl", "category": "Ministry", "image": "assets/project-09.webp"}, {"title": "Jay Kutz Exclusive", "category": "Commercial", "image": "assets/project-10.webp"}, {"title": "Jostech \u2014 Happy New Year", "category": "Corporate", "image": "assets/project-11.webp"}, {"title": "Leadership Retreat", "category": "Ministry", "image": "assets/project-12.webp"}, {"title": "Nyolle\u2019s Crochet Oasis", "category": "Commercial", "image": "assets/project-13.webp"}, {"title": "Welcome to December", "category": "Seasonal", "image": "assets/project-14.webp"}, {"title": "OG34 Retreat", "category": "Ministry", "image": "assets/project-15.webp"}, {"title": "Welcome to September", "category": "Seasonal", "image": "assets/project-16.webp"}, {"title": "Testimony Hour \u2014 Ultimate Power", "category": "Ministry", "image": "assets/project-17.webp"}, {"title": "Testimony Hour \u2014 Supreme Authority", "category": "Ministry", "image": "assets/project-18.webp"}, {"title": "Testimony Hour \u2014 Strange but Remarkable", "category": "Ministry", "image": "assets/project-19.webp"}, {"title": "Testimony Hour \u2014 October Alternate", "category": "Ministry", "image": "assets/project-20.webp"}, {"title": "11 Days to Christmas", "category": "Countdown Chronicles", "image": "assets/project-21.webp"}, {"title": "14 Days to Christmas", "category": "Countdown Chronicles", "image": "assets/project-22.webp"}, {"title": "Kingdom Giants", "category": "Ministry", "image": "assets/project-23.webp"}];
+const projects = [
+  {
+    "title": "Exam Reminder",
+    "category": "Inspirational",
+    "image": "assets/project-01.webp"
+  },
+  {
+    "title": "Arewa Crunchy Chin-Chin",
+    "category": "Brand/Commercial",
+    "image": "assets/project-02.webp",
+    "description": "",
+    "featured": false
+  },
+  {
+    "title": "Birthday design for CGCY Youth Connect",
+    "category": "Birthday Designs",
+    "image": "assets/project-03.webp",
+    "description": "Esther Birthday",
+    "featured": false
+  },
+  {
+    "title": "Yusuff Birthday",
+    "category": "Celebrations",
+    "image": "assets/project-04.webp"
+  },
+  {
+    "title": "Cover design",
+    "category": "Inspirational",
+    "image": "assets/project-05.webp",
+    "description": "Friends Quotes",
+    "featured": false
+  },
+  {
+    "title": "Birthday design for CGCY Youth Connect",
+    "category": "Birthday Designs",
+    "image": "assets/project-06.webp",
+    "description": "",
+    "featured": false
+  },
+  {
+    "title": "Ewaoluwa Birthday",
+    "category": "Celebrations",
+    "image": "assets/project-07.webp"
+  },
+  {
+    "title": "Global Mission",
+    "category": "Ministry",
+    "image": "assets/project-08.webp"
+  },
+  {
+    "title": "God’s Girl",
+    "category": "Ministry",
+    "image": "assets/project-09.webp"
+  },
+  {
+    "title": "Jay Kutz Exclusive",
+    "category": "Commercial",
+    "image": "assets/project-10.webp"
+  },
+  {
+    "title": "Jostech — Happy New Year",
+    "category": "Corporate",
+    "image": "assets/project-11.webp"
+  },
+  {
+    "title": "Leadership Retreat",
+    "category": "Ministry",
+    "image": "assets/project-12.webp"
+  },
+  {
+    "title": "Nyella Crochet Oasis",
+    "category": "Brand/Commercial",
+    "image": "assets/project-13.webp",
+    "description": "",
+    "featured": false
+  },
+  {
+    "title": "Welcome to December",
+    "category": "Seasonal",
+    "image": "assets/project-14.webp"
+  },
+  {
+    "title": "OG34 Retreat",
+    "category": "Ministry",
+    "image": "assets/project-15.webp"
+  },
+  {
+    "title": "Welcome to September",
+    "category": "Seasonal",
+    "image": "assets/project-16.webp"
+  },
+  {
+    "title": "Global Mission Network designs",
+    "category": "Church/Ministry",
+    "image": "assets/project-17.webp",
+    "description": "Testimony Hour — Ultimate Power",
+    "featured": false
+  },
+  {
+    "title": "Global Mission Network designs",
+    "category": "Church/Ministry",
+    "image": "assets/project-18.webp",
+    "description": "Testimony Hour — Supreme Authority",
+    "featured": false
+  },
+  {
+    "title": "Global Mission Network designs",
+    "category": "Church/Ministry",
+    "image": "assets/upload-a1d555dc-8bd2-4292-9483-48deeeb86b42.jpg",
+    "description": "Testimony Hour — Strange but remarkable",
+    "featured": true
+  },
+  {
+    "title": "11 Days to Christmas",
+    "category": "Countdown Chronicles",
+    "image": "assets/project-21.webp"
+  },
+  {
+    "title": "14 Days to Christmas",
+    "category": "Countdown Chronicles",
+    "image": "assets/project-22.webp"
+  },
+  {
+    "title": "Kingdom Giants",
+    "category": "Ministry",
+    "image": "assets/project-23.webp"
+  }
+];
