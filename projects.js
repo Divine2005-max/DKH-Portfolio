@@ -4,7 +4,8 @@ const projects = [
     "category": "Campaigns & Creative Series",
     "description": "08 Days to Christmas",
     "featured": false,
-    "image": "assets/upload-43fb271a-d4aa-45d2-a874-f613166c6990.png"
+    "image": "assets/upload-43fb271a-d4aa-45d2-a874-f613166c6990.png",
+    "collectionCover": true
   },
   {
     "title": "Exam Reminder",
@@ -16,7 +17,8 @@ const projects = [
     "category": "Brand/Commercial",
     "image": "assets/project-02.webp",
     "description": "",
-    "featured": false
+    "featured": false,
+    "collectionCover": false
   },
   {
     "title": "Birthday design for CGCY Youth Connect",
@@ -64,7 +66,8 @@ const projects = [
     "category": "Brand/Commercial",
     "image": "assets/project-10.webp",
     "description": "Jay Kutz Exclusive",
-    "featured": false
+    "featured": false,
+    "collectionCover": true
   },
   {
     "title": "Jostech — Happy New Year",
@@ -81,7 +84,8 @@ const projects = [
     "category": "Brand/Commercial",
     "image": "assets/project-13.webp",
     "description": "",
-    "featured": false
+    "featured": false,
+    "collectionCover": false
   },
   {
     "title": "Welcome to December",
@@ -124,14 +128,16 @@ const projects = [
     "category": "Campaigns & Creative Series",
     "image": "assets/project-21.webp",
     "description": "11 Days to Christmas",
-    "featured": false
+    "featured": false,
+    "collectionCover": false
   },
   {
     "title": "Countdown Chronicles",
     "category": "Campaigns & Creative Series",
     "image": "assets/project-22.webp",
     "description": "14 Days to Christmas",
-    "featured": false
+    "featured": false,
+    "collectionCover": false
   },
   {
     "title": "Kingdom Giants",
