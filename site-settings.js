@@ -8,5 +8,10 @@ const siteSettings = {
   "bio": "I'm Oriowo Divine Adebusoye, popularly known as Demiladeyh, a creative designer, visual storyteller, tech enthusiast, electrical and electronics engineering student, and founder of Demiladeyh Kre8tive Hub.",
   "philosophy": "My passion lies in combining creativity, technology and intentional storytelling to bring ideas to life. I believe every design should go beyond aesthetics and communicate a purpose.",
   "workflow": "01 · Discovery — Understand your goals, audience and message.\n02 · Creative direction — Develop concepts and visual references.\n03 · Design — Create and refine the visual solution.\n04 · Review — Gather feedback and make agreed revisions.\n05 · Delivery — Prepare the final assets for use.",
-  "instagram": "https://www.instagram.com/demilad_099/"
+  "instagram": "https://www.instagram.com/demilad_099/",
+  "workflowTitle": "Creative workflow",
+  "bg": "#111210",
+  "fg": "#f4f2e9",
+  "accent": "#d8fa53",
+  "muted": "#b5b6aa"
 };
