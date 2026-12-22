@@ -1,5 +1,12 @@
 const projects = [
   {
+    "title": "Countdown Chronicles",
+    "category": "Campaigns & Creative Series",
+    "description": "08 Days to Christmas",
+    "featured": false,
+    "image": "assets/upload-43fb271a-d4aa-45d2-a874-f613166c6990.png"
+  },
+  {
     "title": "Exam Reminder",
     "category": "Inspirational",
     "image": "assets/project-01.webp"
@@ -53,9 +60,11 @@ const projects = [
     "image": "assets/project-09.webp"
   },
   {
-    "title": "Jay Kutz Exclusive",
-    "category": "Commercial",
-    "image": "assets/project-10.webp"
+    "title": "Salon design",
+    "category": "Brand/Commercial",
+    "image": "assets/project-10.webp",
+    "description": "Jay Kutz Exclusive",
+    "featured": false
   },
   {
     "title": "Jostech — Happy New Year",
@@ -108,17 +117,21 @@ const projects = [
     "category": "Church/Ministry",
     "image": "assets/upload-a1d555dc-8bd2-4292-9483-48deeeb86b42.jpg",
     "description": "Testimony Hour — Strange but remarkable",
-    "featured": true
+    "featured": false
   },
   {
-    "title": "11 Days to Christmas",
-    "category": "Countdown Chronicles",
-    "image": "assets/project-21.webp"
+    "title": "Countdown Chronicles",
+    "category": "Campaigns & Creative Series",
+    "image": "assets/project-21.webp",
+    "description": "11 Days to Christmas",
+    "featured": false
   },
   {
-    "title": "14 Days to Christmas",
-    "category": "Countdown Chronicles",
-    "image": "assets/project-22.webp"
+    "title": "Countdown Chronicles",
+    "category": "Campaigns & Creative Series",
+    "image": "assets/project-22.webp",
+    "description": "14 Days to Christmas",
+    "featured": false
   },
   {
     "title": "Kingdom Giants",
