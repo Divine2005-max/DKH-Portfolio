@@ -13,5 +13,53 @@ const siteSettings = {
   "bg": "#111210",
   "fg": "#f4f2e9",
   "accent": "#d8fa53",
-  "muted": "#b5b6aa"
+  "muted": "#b5b6aa",
+  "socialLinks": [
+    {
+      "platform": "Instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/demilad_099",
+      "enabled": true
+    },
+    {
+      "platform": "TikTok",
+      "label": "TikTok",
+      "url": "",
+      "enabled": true
+    },
+    {
+      "platform": "Facebook",
+      "label": "Facebook",
+      "url": "",
+      "enabled": false
+    },
+    {
+      "platform": "YouTube",
+      "label": "YouTube",
+      "url": "",
+      "enabled": false
+    },
+    {
+      "platform": "Pinterest",
+      "label": "Pinterest",
+      "url": "",
+      "enabled": false
+    },
+    {
+      "platform": "Behance",
+      "label": "Behance",
+      "url": "",
+      "enabled": false
+    },
+    {
+      "platform": "WhatsApp",
+      "label": "WhatsApp",
+      "url": "https://wa.me/2349135159507",
+      "enabled": true
+    }
+  ],
+  "name": "Demiladeyh Kre8tive Hub",
+  "tagline": "Exceptional eye-catching visuals",
+  "accentColor": "#d5a94f",
+  "whatsappNumber": "2349135159507"
 };
