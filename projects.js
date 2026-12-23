@@ -15,10 +15,10 @@ const projects = [
     "featured": false
   },
   {
-    "title": "Arewa Crunchy Chin-Chin",
-    "category": "Brand/Commercial",
+    "title": "Commercials for Arewa Crunchy Chin-Chin",
+    "category": "Commercial & Advertising Designs",
     "image": "assets/project-02.webp",
-    "description": "",
+    "description": "Arewa Crunchy Chin-Chin",
     "featured": false,
     "collectionCover": false
   },
