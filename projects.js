@@ -1,6 +1,6 @@
 const projects = [
   {
-    "title": "Countdown Chronicles",
+    "title": "Countdown Chronicles - 08 days to",
     "category": "Campaigns & Creative Series",
     "description": "08 Days to Christmas",
     "featured": false,
@@ -111,7 +111,7 @@ const projects = [
   },
   {
     "title": "Global Mission Network designs",
-    "category": "Church/Ministry",
+    "category": "Ministry & Church Designs",
     "image": "assets/project-18.webp",
     "description": "Testimony Hour — Supreme Authority",
     "featured": false
@@ -132,7 +132,7 @@ const projects = [
     "collectionCover": false
   },
   {
-    "title": "Countdown Chronicles",
+    "title": "Countdown Chronicles - 14 days to",
     "category": "Campaigns & Creative Series",
     "image": "assets/project-22.webp",
     "description": "14 Days to Christmas",
@@ -140,8 +140,10 @@ const projects = [
     "collectionCover": false
   },
   {
-    "title": "Kingdom Giants",
-    "category": "Ministry",
-    "image": "assets/project-23.webp"
+    "title": "Kingdom Giants Identity",
+    "category": "Ministry & Church Designs",
+    "image": "assets/project-23.webp",
+    "description": "",
+    "featured": false
   }
 ];
