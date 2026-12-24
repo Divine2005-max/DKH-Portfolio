@@ -1,5 +1,17 @@
 const projects = [
   {
+    "title": "Happy new month - March",
+    "category": "Seasonal & Monthly Designs",
+    "type": "New Month",
+    "image": "assets/march-dkh.png",
+    "description": "",
+    "tags": [
+      "happy new month"
+    ],
+    "featured": true,
+    "published": true
+  },
+  {
     "title": "Birthday Design for Apostle Femi Lazarus",
     "category": "Events & Celebration Designs",
     "type": "Birthday design",
