@@ -120,8 +120,13 @@ const projects = [
   },
   {
     "title": "Welcome to December",
-    "category": "Seasonal",
-    "image": "assets/project-14.webp"
+    "category": "Seasonal & Monthly Designs",
+    "image": "assets/project-14.webp",
+    "type": "",
+    "description": "",
+    "tags": [],
+    "featured": false,
+    "published": true
   },
   {
     "title": "Leadership Retreat for Ogun 34",
@@ -132,8 +137,13 @@ const projects = [
   },
   {
     "title": "Welcome to September",
-    "category": "Seasonal",
-    "image": "assets/project-16.webp"
+    "category": "Seasonal & Monthly Designs",
+    "image": "assets/project-16.webp",
+    "type": "",
+    "description": "",
+    "tags": [],
+    "featured": false,
+    "published": true
   },
   {
     "title": "Testimony Hour for December",
