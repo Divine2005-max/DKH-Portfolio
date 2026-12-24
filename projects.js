@@ -1,5 +1,17 @@
 const projects = [
   {
+    "title": "Birthday Design for Apostle Femi Lazarus",
+    "category": "Events & Celebration Designs",
+    "type": "Birthday design",
+    "image": "assets/afl.png",
+    "description": "",
+    "tags": [
+      "Birthday"
+    ],
+    "featured": false,
+    "published": true
+  },
+  {
     "title": "Countdown Chronicles - 08 days to",
     "category": "Campaigns & Creative Series",
     "description": "08 Days to Christmas",
